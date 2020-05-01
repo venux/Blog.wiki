@@ -44,3 +44,20 @@ Kafka 不管记录有没有被消费，都会持久化保存记录，直到超�
 * 弹性伸缩：可超出单个服务器的大小
 * 充当并行处理的单元
 
+## 分布式
+
+分区日志分布在 Kafka 集群中，每台服务器都通过共享的分区以处理数据和请求。为了容错性，每个分区根据配置的数目复制到不同服务器中。
+每个分区都有台服务器充当 Leader，且有0个或多个服务器充当 Followers。Leader 处理该分区的所有的读和写，其他 Followers 被动的复制 Leader。当 Leader 挂了，某个 Followers 自定成为新的 Leader。为了均衡，每台服务器都充当某些分区的 Leader 和其他分区的 Follower。
+
+## [geo-replication（地理复制）](https://kafka.apache.org/intro.html#intro_geo-replication)
+
+Kafka MirrorMaker
+
+## Producers（生产者）
+
+发布数据到 Topic 的某个 partition，可通过 round-robin（轮询）或者 semantic partition（语义化）to balance load.
+
+## Consumers（消费者）
+
+消费者使用 **a consumer group name** 标记，并且发布到主题的**每条记录**都会传递到**每个订阅消费者组中的一个消费者实例**。
+![consumer-groups](https://kafka.apache.org/25/images/consumer-groups.png)
