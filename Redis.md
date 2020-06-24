@@ -20,4 +20,13 @@
 
 `redis-cli -h IP地址 -p 端口` //默认IP本机 端口6379
 
+# 配置
 
+redis.[XXX].conf 可在 redis-server 启动时指定
+
+## 设置访问密码
+
+`requirepass XXX`
+
+
+requirepass
