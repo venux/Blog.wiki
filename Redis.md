@@ -29,3 +29,19 @@ redis.[XXX].conf 可在 redis-server 启动时指定
 `requirepass XXX`
 
 客户端连接后授权命令：`auth XXX`
+
+## 守护进程（默认否）
+
+`daemonize yes`
+
+## 端口 
+
+`port 6379`
+
+## 绑定的主机地址
+
+`bind 127.0.0.1`
+
+## 客户端空闲时间自动关闭连接（0表示不关闭）
+
+`timeout 300`
