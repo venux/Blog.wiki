@@ -20,6 +20,10 @@
 
 `redis-cli -h IP地址 -p 端口` //默认IP本机 端口6379
 
+# 关闭
+
+`shutdown`
+
 # 配置
 
 redis.[XXX].conf 可在 redis-server 启动时指定
@@ -45,3 +49,5 @@ redis.[XXX].conf 可在 redis-server 启动时指定
 ## 客户端空闲时间自动关闭连接（0表示不关闭）
 
 `timeout 300`
+
+#
