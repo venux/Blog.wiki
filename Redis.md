@@ -28,5 +28,4 @@ redis.[XXX].conf 可在 redis-server 启动时指定
 
 `requirepass XXX`
 
-
-requirepass
+客户端连接后授权命令：`auth XXX`
